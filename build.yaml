@@ -11,7 +11,7 @@ include:
     # CDC ACM plumbing that zmk-feature-cdc-acm-bootloader-trigger selects.
     # CONFIG_ZMK_STUDIO is off here, so no Studio RPC is built into it.
     snippet: >-
-      studio-rpc-usb-uart dya-studio-peripheral
+      studio-rpc-usb-uart dya-studio-peripheral input-trackpad-mini input-split
     artifact-name: torabo_tsuki_lp_left_peripheral
   # 切り分け用。&studio_unlock を押さずに DYA Studio へ接続できる。
   # 通常はこちらを書き込まないこと。dya-studio-debug-unlocked は
